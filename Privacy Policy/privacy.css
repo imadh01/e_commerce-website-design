@@ -1,0 +1,315 @@
+/* ===== PRIVACY POLICY PAGE STYLES (self-contained, no globals) ===== */
+/* Palette: orange / white / blue */
+
+:root {
+  --brand-blue: #042954;
+  --brand-orange: #F06E25;
+  --white: #ffffff;
+  --bg-gray: #f9f9f9;
+  --text-muted: #444c56;
+  --border-soft: #e7e9ec;
+  --font-main: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--white);
+  color: var(--brand-blue);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ===== HERO BANNER ===== */
+.privacy-hero {
+  position: relative;
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-image: url('https://images.unsplash.com/photo-1490818387583-1baba5e638af?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.75) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 24px;
+}
+
+.privacy-hero h1 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: var(--brand-blue);
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.breadcrumb a:hover { color: var(--brand-orange); }
+
+.crumb-sep { color: var(--text-muted); }
+
+.crumb-current { color: var(--brand-orange); font-weight: 700; }
+
+/* ===== PRIVACY LAYOUT ===== */
+.privacy-layout {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 60px 24px 80px;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+/* ===== SIDEBAR NAV ===== */
+.privacy-nav {
+  position: sticky;
+  top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nav-link {
+  padding: 12px 18px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border-left: 3px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.nav-link:hover {
+  color: var(--brand-blue);
+  background: var(--bg-gray);
+}
+
+.nav-link.active {
+  color: var(--brand-blue);
+  border-left-color: var(--brand-orange);
+  font-weight: 700;
+}
+
+/* ===== PRIVACY CONTENT ===== */
+.privacy-content section {
+  margin-bottom: 48px;
+  scroll-margin-top: 40px;
+}
+
+.privacy-content section:last-child { margin-bottom: 0; }
+
+.privacy-content h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--brand-blue);
+  margin-bottom: 18px;
+}
+
+.privacy-content p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.85;
+  margin-bottom: 18px;
+}
+
+.privacy-content p:last-child { margin-bottom: 0; }
+
+.privacy-content p strong {
+  color: var(--brand-blue);
+  font-weight: 700;
+}
+
+.privacy-content ol {
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.85;
+  padding-left: 22px;
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.inline-link {
+  color: var(--brand-orange);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.inline-link:hover {
+  color: #d85f1c;
+}
+
+/* ===== APP PROMO SECTION ===== */
+.app-promo {
+  background: var(--bg-gray);
+  padding: 70px 24px;
+}
+
+.promo-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.promo-text h2 {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: var(--brand-blue);
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.promo-text p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 30px;
+  max-width: 460px;
+}
+
+.store-badges {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.store-badge {
+  background: var(--brand-blue);
+  color: var(--white);
+  padding: 11px 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.store-badge:hover {
+  background: var(--brand-orange);
+  transform: translateY(-2px);
+}
+
+.store-badge span {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.store-badge small {
+  font-size: 0.68rem;
+  opacity: 0.85;
+}
+
+.store-badge strong {
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.promo-image {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.promo-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .privacy-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .privacy-nav {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-bottom: 1px solid var(--border-soft);
+    padding-bottom: 20px;
+  }
+
+  .nav-link {
+    border-left: none;
+    border-bottom: 3px solid transparent;
+    padding: 8px 14px;
+    background: var(--bg-gray);
+    border-radius: 30px;
+    font-size: 0.85rem;
+  }
+
+  .nav-link.active {
+    border-bottom-color: var(--brand-orange);
+    background: #fdf0e7;
+  }
+
+  .promo-inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .promo-image { order: -1; }
+
+  .promo-text p { max-width: 100%; }
+}
+
+@media (max-width: 768px) {
+  .privacy-hero { min-height: 260px; }
+  .privacy-hero h1 { font-size: 2rem; }
+  .privacy-layout { padding: 40px 20px 50px; }
+  .privacy-content h2 { font-size: 1.3rem; }
+  .app-promo { padding: 50px 20px; }
+  .promo-text h2 { font-size: 1.7rem; }
+}
+
+@media (max-width: 480px) {
+  .privacy-hero { min-height: 220px; }
+  .privacy-hero h1 { font-size: 1.6rem; }
+  .breadcrumb { font-size: 0.85rem; }
+  .privacy-content h2 { font-size: 1.15rem; }
+  .privacy-content p,
+  .privacy-content ol { font-size: 0.93rem; }
+  .promo-text h2 { font-size: 1.4rem; }
+  .store-badges { flex-direction: column; }
+  .store-badge { justify-content: center; }
+}

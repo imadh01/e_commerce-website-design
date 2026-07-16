@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Header Component Preview</title>
+    <link rel="stylesheet" href="header.css" />
+  </head>
+  <body>
+    <!-- ===== SITE HEADER (drop this block into any page) ===== -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-top">
+        <div class="header-top-inner">
+          <a href="home.html" class="logo">
+            <span class="logo-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M4 8L5 4H19L20 8"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M4 8H20L19 20H5L4 8Z"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            Mamluk<span>.</span>
+          </a>
+
+          <div class="search-bar">
+            <input type="text" placeholder="What are you looking..." />
+            <button type="button" aria-label="Search">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <circle
+                  cx="11"
+                  cy="11"
+                  r="7"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="M21 21L16.65 16.65"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div class="header-actions">
+            <button type="button" class="cart-btn" aria-label="Cart">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M6 6H21L19 15H8L6 6Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M6 6L5 2H2"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <circle cx="9" cy="20" r="1.5" fill="currentColor" />
+                <circle cx="18" cy="20" r="1.5" fill="currentColor" />
+              </svg>
+              <span class="cart-count" id="cartCount">0</span>
+              <span class="action-label">Cart</span>
+            </button>
+            <button type="button" class="signin-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <circle
+                  cx="12"
+                  cy="8"
+                  r="4"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="M4 20C4 16.5 7.5 14 12 14C16.5 14 20 16.5 20 20"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span class="action-label">Sign In</span>
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="mobile-toggle"
+            id="mobileToggle"
+            aria-label="Toggle menu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="main-nav" id="mainNav">
+        <div class="main-nav-inner">
+          <a href="home.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="faq.html" class="nav-link">FAQ</a>
+          <a href="contact.html" class="nav-link">Contact Us</a>
+          <a href="privacy.html" class="nav-link">Privacy Policy</a>
+          <a href="terms.html" class="nav-link">Terms &amp; Conditions</a>
+        </div>
+      </nav>
+    </header>
+
+    <script src="header.js"></script>
+  </body>
+</html>
